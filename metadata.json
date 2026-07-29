@@ -1,0 +1,6 @@
+{
+  "name": "SharePoint Workspace Manager",
+  "description": "A hierarchical workspace and menu management platform for SharePoint lists with dark mode, customizable menus, and CRUD table views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
